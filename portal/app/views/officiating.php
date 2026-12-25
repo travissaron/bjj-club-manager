@@ -1,6 +1,6 @@
 <?php /** @var array $scoring */ ?>
 <section class="page-head">
-  <div class="eyebrow">IBJJF Scoring &amp; Rolling · 柔術</div>
+  <div class="eyebrow">IBJJF Scoring &amp; Rolling</div>
   <h1>IBJJF Scoring, Positional Sparring &amp; Rolling</h1>
   <p class="lede">
     Standard IBJJF points hierarchy, stabilization rules, and academy sparring culture.

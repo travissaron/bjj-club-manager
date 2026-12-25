@@ -1,6 +1,6 @@
 <?php /** @var array $submissions */ ?>
 <section class="page-head">
-  <div class="eyebrow">Submissions &amp; Legality · 関節技 · 絞技</div>
+  <div class="eyebrow">Submissions &amp; Legality · 関節技</div>
   <h1>Submissions, Chokes, Locks &amp; IBJJF Belt Legality</h1>
   <p class="lede">
     Primary upper-body locks, strangles, and leg entanglements with adult IBJJF competition legality notes.

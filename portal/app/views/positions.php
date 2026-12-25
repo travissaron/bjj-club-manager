@@ -1,6 +1,6 @@
 <?php /** @var array $positions */ ?>
 <section class="page-head">
-  <div class="eyebrow">Positional Hierarchy · 柔術</div>
+  <div class="eyebrow">Positional Hierarchy</div>
   <h1>Positional Map — Guards, Passing, Top Control &amp; Escapes</h1>
   <p class="lede">
     Core BJJ positional systems organized from foundational escapes and closed guard through open/half guard and high-percentage passing.

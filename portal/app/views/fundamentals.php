@@ -1,6 +1,6 @@
 <?php /** @var array $principles */ ?>
 <section class="page-head">
-  <div class="eyebrow">BJJ Pillars &amp; Mat Culture · 柔術</div>
+  <div class="eyebrow">BJJ Pillars &amp; Mat Culture</div>
   <h1>BJJ Pillars, Mat Culture &amp; Safety</h1>
   <p class="lede">
     Core principles of Brazilian Jiu-Jitsu: positional hierarchy, leverage over strength, and safe training culture.
